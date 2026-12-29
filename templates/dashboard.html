@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Team Task Manager</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f1f5f9; color: #1e293b; }
+        
+        .navbar {
+            background: #0f172a;
+            color: white;
+            padding: 16px 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .navbar h2 { font-size: 20px; font-weight: 600; }
+        .user-info { display: flex; align-items: center; gap: 15px; font-size: 14px; }
+        .role-tag { background: #334155; padding: 4px 10px; border-radius: 12px; font-size: 12px; text-transform: uppercase; }
+        .logout-btn { background: #ef4444; color: white; text-decoration: none; padding: 6px 14px; border-radius: 6px; font-weight: 500; }
+        .logout-btn:hover { background: #dc2626; }
+
+        /* Main Container & Grid */
+        .container { max-width: 1100px; margin: 30px auto; padding: 0 20px; }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 768px) { .grid-2, .form-row { grid-template-columns: 1fr; } }
+
+        /* Cards */
+        .card {
+            background: white;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            border: 1px solid #e2e8f0;
+        }
+        .card h3 {
+            font-size: 16px;
+            color: #0f172a;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        /* Forms */
+        .form-group { display: flex; flex-direction: column; gap: 10px; }
+        input, select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 14px;
+            outline: none;
+        }
+        input:focus, select:focus { border-color: #2563eb; }
+        
+        button {
+            padding: 10px 16px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button:hover { background: #1d4ed8; }
+        .btn-teal { background: #0d9488; }
+        .btn-teal:hover { background: #0f766e; }
+        .btn-green { background: #16a34a; padding: 6px 12px; font-size: 13px; }
+        .btn-red { background: #dc2626; padding: 6px 12px; font-size: 13px; }
+
+        /* Badges & Lists */
+        .ws-list { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+        .ws-pill { background: #f1f5f9; border: 1px solid #cbd5e1; padding: 4px 10px; border-radius: 6px; font-size: 13px; }
+        
+        .item-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #f1f5f9;
+            gap: 12px;
+        }
+        .item-row:last-child { border-bottom: none; }
+        .member-badge {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 3px 9px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 500;
+            margin-right: 4px;
+        }
+        .badge {
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            display: inline-block;
+        }
+        .status-pending { background: #fef3c7; color: #92400e; }
+        .status-in_progress { background: #dbeafe; color: #1e40af; }
+        .status-completed { background: #dcfce7; color: #166534; }
+        .prio-high { background: #fee2e2; color: #991b1b; }
+        .prio-medium { background: #e0e7ff; color: #3730a3; }
+        .prio-low { background: #f1f5f9; color: #475569; }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <h2>Team Task Manager</h2>
+        <div class="user-info">
+            <span>Welcome, <strong>{{ user.username }}</strong></span>
+            <span class="role-tag">{{ user.role }}</span>
+            <a href="/logout" class="logout-btn">Logout</a>
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <!-- Row 1: Create Workspace & Create Project -->
+        <div class="grid-2">
+            <div class="card">
+                <h3>1. Create Workspace</h3>
+                <form method="post" action="/web/workspaces" class="form-group">
+                    <input type="text" name="name" placeholder="Workspace name (e.g. Marketing, Dev)" required>
+                    <button type="submit">Create Workspace</button>
+                </form>
+                <div class="ws-list">
+                    {% for ws in workspaces %}
+                        <span class="ws-pill">#{{ ws.id }} {{ ws.name }}</span>
+                    {% else %}
+                        <small style="color:#64748b;">No workspaces yet.</small>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>2. Create Project</h3>
+                <form method="post" action="/web/projects" class="form-group">
+                    <input type="text" name="name" placeholder="Project name" required>
+                    <input type="text" name="description" placeholder="Short description (optional)">
+                    <select name="workspace_id" required>
+                        <option value="" disabled selected>Select Workspace</option>
+                        {% for ws in workspaces %}
+                        <option value="{{ ws.id }}">{{ ws.name }}</option>
+                        {% endfor %}
+                    </select>
+                    <button type="submit">Create Project</button>
+                </form>
+            </div>
+        </div>
+<div class="card" style="margin-top: 20px;">
+    <h3>Projects</h3>
+    {% if projects %}
+        <ul style="list-style: none; padding: 0;">
+        {% for proj in projects %}
+            <li style="display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #e2e8f0;">
+                <div>
+                    <strong>{{ proj.name }}</strong>
+                    {% if proj.description %} — <span style="color: #64748b;">{{ proj.description }}</span>{% endif %}
+                </div>
+
+                {% if user.role == 'admin' %}
+                <form method="post" action="/web/projects/{{ proj.id }}/delete" style="margin: 0;">
+                    <button type="submit" style="background: #ef4444; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer;">
+                        Delete
+                    </button>
+                </form>
+                {% endif %}
+            </li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p style="color: #64748b;">No projects available.</p>
+    {% endif %}
+</div>
+
+
+        <div class="grid-2">
+            <div class="card">
+                <h3>3. Add Member to Project</h3>
+                <form method="post" action="/web/projects/add-member" class="form-group">
+                    <select name="project_id" required>
+                        <option value="" disabled selected>Select Project</option>
+                        {% for proj in projects %}
+                        <option value="{{ proj.id }}">{{ proj.name }}</option>
+                        {% endfor %}
+                    </select>
+                    <select name="user_id" required>
+                        <option value="" disabled selected>Select User to Add</option>
+                        {% for u in all_users %}
+                        <option value="{{ u.id }}">{{ u.username }} ({{ u.role }})</option>
+                        {% endfor %}
+                    </select>
+                    <button type="submit" class="btn-teal">Add Member</button>
+                </form>
+            </div>
+            
+
+            <div class="card">
+                <h3>4. Add New Task</h3>
+                <form method="post" action="/web/tasks" class="form-group">
+                    <input type="text" name="title" placeholder="Task title" required>
+                    <input type="text" name="description" placeholder="Task details (optional)">
+                    
+                    <div class="form-row">
+                        <select name="project_id" required>
+                            <option value="" disabled selected>Select Project</option>
+                            {% for proj in projects %}
+                            <option value="{{ proj.id }}">{{ proj.name }}</option>
+                            {% endfor %}
+                        </select>
+
+                        <select name="assignee_id">
+                            <option value="">Assign To (Optional)</option>
+                            {% for u in all_users %}
+                            <option value="{{ u.id }}">{{ u.username }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <select name="priority">
+                            <option value="low">Priority: Low</option>
+                            <option value="medium" selected>Priority: Medium</option>
+                            <option value="high">Priority: High</option>
+                        </select>
+
+                        <select name="status">
+                            <option value="pending" selected>Status: Pending</option>
+                            <option value="in_progress">Status: In Progress</option>
+                            <option value="completed">Status: Completed</option>
+                        </select>
+                    </div>
+
+                    <input type="date" name="due_date" title="Due Date">
+                    <button type="submit">Add Task</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="card" style="margin-bottom: 24px;">
+            <h3>Active Projects & Team Members</h3>
+            {% for proj in projects %}
+            <div class="item-row">
+                <div>
+                    <strong style="font-size: 15px;">{{ proj.name }}</strong>
+                    {% if proj.description %}<span style="color:#64748b; font-size: 14px;"> — {{ proj.description }}</span>{% endif %}
+                    <div style="font-size: 12px; color: #64748b; margin-top: 4px;">Workspace ID: {{ proj.workspace_id }}</div>
+                </div>
+                <div>
+                                       {% for m in proj.members %}
+                        <span class="member-badge">@{{ m.username }}</span>
+                    {% endfor %}
+                </div>
+            </div>
+            {% else %}
+            <p style="color:#64748b; font-size: 14px;">Abhi koi project nahi bana.</p>
+            {% endfor %}
+        </div>
+
+        <option value="">All Assignees</option>
+        {% for u in all_users %}
+            <option value="{{ u.id }}" {% if selected_assignee == u.id|string %}selected{% endif %}>
+                {{ u.username }}
+            </option>
+        {% endfor %}
+    </select>
+
+    <input type="date" name="due_date" value="{{ selected_due_date }}" style="padding: 7px; border: 1px solid #ccc; border-radius: 4px;">
+
+    <button type="submit" style="padding: 8px 15px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">
+        Filter
+    </button>
+
+    <a href="/" style="padding: 8px 12px; background-color: #6c757d; color: white; text-decoration: none; border-radius: 4px;">
+        Reset
+    </a>
+</form>
+
+     <!-- Row 4: Tasks List -->
+<div class="card">
+    <h3>All Tasks</h3>
+
+    <!-- 1. FILTER & SEARCH BAR (Sirf ek dafa, loop se upar) -->
+    <form method="get" action="/" style="margin-bottom: 20px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
+        <input type="text" name="search" placeholder="Search title..." value="{{ search_query }}" style="padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+
+        <select name="task_status" style="padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+            <option value="">All Status</option>
+            <option value="pending" {% if selected_status == 'pending' %}selected{% endif %}>Pending</option>
+            <option value="in_progress" {% if selected_status == 'in_progress' %}selected{% endif %}>In Progress</option>
+            <option value="completed" {% if selected_status == 'completed' %}selected{% endif %}>Completed</option>
+        </select>
+
+        <select name="assignee_id" style="padding: 8px; border: 1px solid #ccc; border-radius: 4px;">
+            <option value="">All Assignees</option>
+            {% for u in all_users %}
+                <option value="{{ u.id }}" {% if selected_assignee == u.id|string %}selected{% endif %}>
+                    {{ u.username }}
+                </option>
+            {% endfor %}
+        </select>
+
+        <input type="date" name="due_date" value="{{ selected_due_date }}" style="padding: 7px; border: 1px solid #ccc; border-radius: 4px;">
+
+        <button type="submit" style="padding: 8px 15px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">
+            Filter
+        </button>
+
+        <a href="/" style="padding: 8px 12px; background-color: #6c757d; color: white; text-decoration: none; border-radius: 4px;">
+            Reset
+        </a>
+    </form>
+
+    <!-- 2. TASKS LIST LOOP -->
+    {% for task in tasks %}
+    <div class="item-row" style="flex-direction: column; align-items: stretch; gap: 12px;">
+        
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+            <div>
+                <strong style="font-size: 15px;">{{ task.title }}</strong>
+                {% if task.description %}<span style="color:#64748b; font-size: 14px;"> — {{ task.description }}</span>{% endif %}
+                <div style="margin-top: 6px; font-size: 12px; color: #64748b; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+                    <span><strong>Project:</strong> {{ task.project.name if task.project else "None" }}</span>
+                    <span>|</span>
+                    <span><strong>Assignee:</strong> {{ task.assignee.username if task.assignee else "Unassigned" }}</span>
+                    <span>|</span>
+                    <span class="badge prio-{{ task.priority }}">{{ task.priority | upper }}</span>
+                    <span class="badge status-{{ task.status }}">{{ task.status }}</span>
+                    {% if task.due_date %}
+                    <span>| <strong>Due:</strong> {{ task.due_date }}</span>
+                    {% endif %}
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 6px; align-items: center;">
+                <form method="post" action="/web/tasks/{{ task.id }}/status">
+                    <select name="new_status" onchange="this.form.submit()" style="padding: 5px 8px; font-size: 12px;">
+                        <option value="pending" {% if task.status == 'pending' %}selected{% endif %}>Pending</option>
+                        <option value="in_progress" {% if task.status == 'in_progress' %}selected{% endif %}>In Progress</option>
+                        <option value="completed" {% if task.status == 'completed' %}selected{% endif %}>Completed</option>
+                    </select>
+                </form>
+                <form method="post" action="/web/tasks/{{ task.id }}/delete">
+                    <button type="submit" class="btn-red">Delete</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Comments Section -->
+        <div style="background: #f8fafc; padding: 10px; border-radius: 6px; font-size: 13px;">
+            <div style="margin-bottom: 8px;">
+                {% for comment in task.comments %}
+                    <div style="margin-bottom: 4px;">
+                        <strong>{{ comment.author.username if comment.author else 'User' }}:</strong> {{ comment.content }}
+                    </div>
+                {% else %}
+                    <span style="color: #94a3b8;">No comments yet.</span>
+                {% endfor %}
+            </div>
+            <form method="post" action="/web/tasks/{{ task.id }}/comments" style="display: flex; gap: 6px;">
+                <input type="text" name="content" placeholder="Write a comment..." required style="flex: 1; padding: 6px; border: 1px solid #cbd5e1; border-radius: 4px;">
+                <button type="submit" style="padding: 6px 12px; background: #3b82f6; color: white; border: none; border-radius: 4px; cursor: pointer;">Post</button>
+            </form>
+        </div>
+
+    </div>
+    {% else %}
+        <p style="color: #64748b;">No tasks found.</p>
+    {% endfor %}
+
+    
+    {% if total_pages > 1 %}
+    <div style="margin-top: 20px; display: flex; gap: 12px; align-items: center; justify-content: center;">
+        {% if page > 1 %}
+            <a href="/?page={{ page - 1 }}&task_status={{ selected_status }}&assignee_id={{ selected_assignee }}&due_date={{ selected_due_date }}&search={{ search_query }}" 
+               style="padding: 6px 12px; border: 1px solid #ccc; border-radius: 4px; text-decoration: none; color: #333;">
+                &laquo; Previous
+            </a>
+        {% endif %}
+
+        <span>Page <strong>{{ page }}</strong> of <strong>{{ total_pages }}</strong> ({{ total_tasks }} tasks)</span>
+
+        {% if page < total_pages %}
+            <a href="/?page={{ page + 1 }}&task_status={{ selected_status }}&assignee_id={{ selected_assignee }}&due_date={{ selected_due_date }}&search={{ search_query }}" 
+               style="padding: 6px 12px; border: 1px solid #ccc; border-radius: 4px; text-decoration: none; color: #333;">
+                Next &raquo;
+            </a>
+        {% endif %}
+    </div>
+{% endif %}
+</div>

@@ -1,0 +1,429 @@
+2026-12-23 17:49:25,827 - INFO - [main.py:21] - Application start ho rahi hai aur database tables check ho rahe hain...
+2026-12-23 17:49:25,933 - INFO - [main.py:24] - Database tables tayyar hain.
+2026-12-23 17:50:25,222 - WARNING - [main.py:178] - Failed login attempt for username: 'ali'
+2026-12-23 17:50:47,561 - INFO - [main.py:201] - User 'ali' kamyabi se login ho gaya.
+2026-12-23 18:01:48,224 - INFO - [main.py:26] - Application band (shutdown) ho rahi hai.
+2026-12-23 18:01:51,456 - INFO - [main.py:21] - Application start ho rahi hai aur database tables check ho rahe hain...
+2026-12-23 18:01:51,587 - INFO - [main.py:24] - Database tables tayyar hain.
+2026-12-23 18:06:21,814 - WARNING - [main.py:178] - Failed login attempt for username: 'ghalat_user'
+2026-12-23 22:15:16,141 - INFO - [main.py:23] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-23 22:15:17,021 - INFO - [main.py:26] - Database tables ready hain.
+2026-12-23 22:15:42,426 - WARNING - [main.py:72] - Invalid ya expired JWT token mila: Signature has expired.
+2026-12-23 22:15:52,258 - INFO - [main.py:209] - User 'ali' login ho gaya.
+2026-12-23 22:20:59,702 - INFO - [main.py:28] - App band ho rahi hai.
+2026-12-23 22:21:03,678 - INFO - [main.py:23] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-23 22:21:03,822 - INFO - [main.py:26] - Database tables ready hain.
+2026-12-23 22:25:51,807 - INFO - [main.py:23] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-23 22:25:51,910 - INFO - [main.py:26] - Database tables ready hain.
+2026-12-23 22:40:22,465 - INFO - [main.py:215] - Ek user ne logout kiya.
+2026-12-23 22:40:30,175 - INFO - [main.py:209] - User 'ayesha' login ho gaya.
+2026-12-23 22:40:46,974 - INFO - [main.py:215] - Ek user ne logout kiya.
+2026-12-23 22:40:49,900 - INFO - [main.py:209] - User 'ali' login ho gaya.
+2026-12-23 22:43:20,723 - INFO - [main.py:235] - User 'ali' ne workspace 'Software development' banaya.
+2026-12-23 22:46:00,666 - INFO - [main.py:263] - User 'ali' ne project 'E-Commerce Web App' banaya.
+2026-12-23 22:46:14,619 - INFO - [main.py:297] - User 'ayesha' ko project 'E-Commerce Web App' mein add kiya gaya.
+2026-12-23 22:46:28,035 - INFO - [main.py:297] - User 'raza' ko project 'E-Commerce Web App' mein add kiya gaya.
+2026-12-23 22:48:00,238 - INFO - [main.py:327] - User 'ali' ne task 'Creating database models and login API ' add kiya.
+2026-12-23 22:52:13,445 - INFO - [main.py:215] - Ek user ne logout kiya.
+2026-12-23 22:52:23,404 - WARNING - [main.py:186] - Failed login attempt for username: 'sara'
+2026-12-23 22:52:37,884 - INFO - [main.py:153] - Naya user register hua: 'sara' (Role: member)
+2026-12-23 22:56:55,024 - INFO - [main.py:28] - App band ho rahi hai.
+2026-12-23 22:57:00,437 - INFO - [main.py:23] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-23 22:57:00,665 - INFO - [main.py:26] - Database tables ready hain.
+2026-12-24 10:46:20,702 - INFO - [main.py:23] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 10:46:20,968 - INFO - [main.py:26] - Database tables ready hain.
+2026-12-24 10:46:40,304 - INFO - [main.py:209] - User 'ali' login ho gaya.
+2026-12-24 10:55:39,107 - INFO - [main.py:28] - App band ho rahi hai.
+2026-12-24 10:55:42,549 - INFO - [main.py:23] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 10:55:42,790 - INFO - [main.py:26] - Database tables ready hain.
+2026-12-24 11:10:23,281 - INFO - [main.py:28] - App band ho rahi hai.
+2026-12-24 11:10:26,558 - INFO - [main.py:23] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 11:10:26,802 - INFO - [main.py:26] - Database tables ready hain.
+2026-12-24 11:13:51,212 - INFO - [main.py:23] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 11:13:51,326 - INFO - [main.py:26] - Database tables ready hain.
+2026-12-24 11:17:16,714 - INFO - [main.py:23] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 11:17:16,856 - INFO - [main.py:26] - Database tables ready hain.
+2026-12-24 11:19:17,628 - INFO - [main.py:28] - App band ho rahi hai.
+2026-12-24 11:34:16,517 - INFO - [main.py:28] - App band ho rahi hai.
+2026-12-24 11:34:16,517 - INFO - [main.py:28] - App band ho rahi hai.
+2026-12-24 11:34:20,029 - INFO - [main.py:23] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 11:34:20,036 - INFO - [main.py:23] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 11:34:20,133 - INFO - [main.py:26] - Database tables ready hain.
+2026-12-24 11:34:20,145 - INFO - [main.py:26] - Database tables ready hain.
+2026-12-24 11:35:09,580 - INFO - [main.py:23] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 11:35:09,650 - INFO - [main.py:26] - Database tables ready hain.
+2026-12-24 11:37:26,403 - INFO - [main.py:28] - App band ho rahi hai.
+2026-12-24 11:55:04,216 - INFO - [main.py:28] - App band ho rahi hai.
+2026-12-24 11:55:04,217 - INFO - [main.py:28] - App band ho rahi hai.
+2026-12-24 11:55:07,609 - INFO - [main.py:24] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 11:55:07,609 - INFO - [main.py:24] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 11:56:25,514 - INFO - [main.py:27] - App band ho rahi hai.
+2026-12-24 11:56:25,534 - INFO - [main.py:27] - App band ho rahi hai.
+2026-12-24 11:56:28,782 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 11:56:28,926 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 11:56:36,611 - WARNING - [main.py:73] - Invalid ya expired JWT token mila: Signature has expired.
+2026-12-24 12:02:18,253 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 12:02:42,176 - WARNING - [main.py:73] - Invalid ya expired JWT token mila: Signature has expired.
+2026-12-24 12:07:43,683 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 12:07:56,808 - WARNING - [main.py:73] - Invalid ya expired JWT token mila: Signature has expired.
+2026-12-24 12:14:19,302 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-24 12:14:21,926 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 12:16:25,646 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-24 12:16:28,338 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 12:16:34,255 - INFO - [main.py:220] - User 'ali' login ho gaya.
+2026-12-24 12:20:36,608 - INFO - [main.py:348] - User 'ali' ne task 'Creating HTML page ' project ID 1 mein add kiya.
+2026-12-24 13:03:13,215 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-24 13:03:16,493 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 13:13:59,206 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-24 13:15:21,254 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 13:23:51,588 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-24 13:23:54,817 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 13:27:38,595 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-24 13:27:42,699 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 13:35:20,371 - WARNING - [main.py:73] - Invalid ya expired JWT token mila: Signature has expired.
+2026-12-24 13:39:02,016 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-24 13:39:05,417 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 13:40:38,891 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-24 13:40:43,071 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 13:50:25,205 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-24 13:50:28,188 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 13:51:09,500 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 13:51:37,218 - WARNING - [main.py:73] - Invalid ya expired JWT token mila: Signature has expired.
+2026-12-24 13:51:40,676 - INFO - [main.py:220] - User 'ali' login ho gaya.
+2026-12-24 13:51:40,882 - ERROR - [main.py:116] - Dashboard Error:
+Traceback (most recent call last):
+  File "C:\Users\Zeeshan\Desktop\Task_manager\main.py", line 103, in home
+    return templates.TemplateResponse(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        request=request,
+        ^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        }
+        ^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\starlette\templating.py", line 149, in TemplateResponse
+    return _TemplateResponse(
+        template,
+    ...<4 lines>...
+        background=background,
+    )
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\starlette\templating.py", line 43, in __init__
+    content = template.render(context)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "templates\dashboard.html", line 285, in top-level template code
+    Comments ({{ task.comments | length }})
+    ^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\orm\attributes.py", line 572, in __get__
+    return self.impl.get(state, dict_)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1071, in get
+    value = self._fire_loader_callables(state, key, passive)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\orm\attributes.py", line 1106, in _fire_loader_callables
+    return self.callable_(state, passive)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\orm\strategies.py", line 1013, in _load_for_state
+    return self._emit_lazyload(
+           ~~~~~~~~~~~~~~~~~~~^
+        session,
+        ^^^^^^^^
+    ...<7 lines>...
+        execution_options,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\orm\strategies.py", line 1185, in _emit_lazyload
+    result = session.execute(
+        stmt, params, execution_options=execution_options
+    )
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\orm\session.py", line 2555, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\orm\session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        conn,
+        ^^^^^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\orm\context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1494, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\sql\elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<9 lines>...
+        param_dict=param_dict,
+    )
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\engine\base.py", line 2354, in _handle_dbapi_exception
+    raise exc_info[1].with_traceback(exc_info[2])
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\engine\default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\dialects\postgresql\asyncpg.py", line 671, in execute
+    await_(self._prepare_and_execute(operation, parameters))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 161, in await_
+    raise exc.MissingGreenlet(
+    ...<2 lines>...
+    )
+sqlalchemy.exc.MissingGreenlet: greenlet_spawn has not been called; can't call await_() here. Was IO attempted in an unexpected place? (Background on this error at: https://sqlalche.me/e/21/xd2s)
+
+2026-12-24 14:05:49,015 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-24 14:05:49,137 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-24 14:10:45,709 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-24 14:10:45,713 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-27 21:22:08,770 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-27 21:22:17,769 - INFO - [main.py:239] - User 'ali' login ho gaya.
+2026-12-28 10:32:21,252 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-28 10:39:17,548 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-28 10:39:21,610 - INFO - [main.py:26] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-28 10:39:55,264 - INFO - [main.py:188] - Naya user register hua: 'eman' (Role: member)
+2026-12-28 10:40:00,583 - INFO - [main.py:244] - User 'ali' login ho gaya.
+2026-12-28 10:40:17,877 - INFO - [main.py:270] - User 'ali' ne workspace 'Web Redesign' banaya.
+2026-12-28 10:41:12,848 - INFO - [main.py:298] - User 'ali' ne project 'Web redesign' banaya.
+2026-12-28 10:41:25,401 - INFO - [main.py:332] - User 'ayesha' ko project 'Web redesign' mein add kiya gaya.
+2026-12-28 10:41:34,790 - INFO - [main.py:332] - User 'eman' ko project 'Web redesign' mein add kiya gaya.
+2026-12-28 10:42:32,646 - INFO - [main.py:372] - User 'ali' ne task 'Editing' project ID 2 mein add kiya.
+2026-12-28 10:47:49,793 - INFO - [main.py:29] - App band ho rahi hai.
+2026-12-28 10:47:54,402 - INFO - [main.py:29] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-28 10:57:25,773 - INFO - [main.py:32] - App band ho rahi hai.
+2026-12-28 10:57:30,062 - INFO - [main.py:29] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-28 11:33:14,800 - INFO - [main.py:399] - User 'ali' ne task 'Write API Documentation' project ID 2 mein add kiya.
+2026-12-28 11:35:39,768 - INFO - [main.py:32] - App band ho rahi hai.
+2026-12-28 11:35:45,326 - INFO - [main.py:29] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-28 11:41:59,090 - WARNING - [main.py:76] - Invalid ya expired JWT token mila: Signature has expired.
+2026-12-28 11:42:02,313 - INFO - [main.py:271] - User 'ali' login ho gaya.
+2026-12-28 11:49:21,684 - ERROR - [main.py:169] - Dashboard Error:
+Traceback (most recent call last):
+  File "C:\Users\Zeeshan\Desktop\Task_manager\main.py", line 147, in home
+    return templates.TemplateResponse(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        request=request,
+        ^^^^^^^^^^^^^^^^
+    ...<16 lines>...
+        }
+        ^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\starlette\templating.py", line 148, in TemplateResponse
+    template = self.get_template(name)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\starlette\templating.py", line 115, in get_template
+    return self.env.get_template(name)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\loaders.py", line 138, in load
+    code = environment.compile(source, name, filename)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "templates\dashboard.html", line 358, in template
+    <!-- 3. PAGINATION BUTTONS ({% endfor %} ke bilkul neeche) -->
+    ^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'endfor'.
+
+2026-12-28 11:52:47,098 - ERROR - [main.py:169] - Dashboard Error:
+Traceback (most recent call last):
+  File "C:\Users\Zeeshan\Desktop\Task_manager\main.py", line 147, in home
+    return templates.TemplateResponse(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        request=request,
+        ^^^^^^^^^^^^^^^^
+    ...<16 lines>...
+        }
+        ^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\starlette\templating.py", line 148, in TemplateResponse
+    template = self.get_template(name)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\starlette\templating.py", line 115, in get_template
+    return self.env.get_template(name)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\loaders.py", line 138, in load
+    code = environment.compile(source, name, filename)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "templates\dashboard.html", line 357, in template
+    <!-- 3. PAGINATION BUTTONS ({% endfor %} ke bilkul neeche) -->
+    ^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'endfor'.
+
+2026-12-28 11:52:48,733 - ERROR - [main.py:169] - Dashboard Error:
+Traceback (most recent call last):
+  File "C:\Users\Zeeshan\Desktop\Task_manager\main.py", line 147, in home
+    return templates.TemplateResponse(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        request=request,
+        ^^^^^^^^^^^^^^^^
+    ...<16 lines>...
+        }
+        ^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\starlette\templating.py", line 148, in TemplateResponse
+    template = self.get_template(name)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\starlette\templating.py", line 115, in get_template
+    return self.env.get_template(name)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\loaders.py", line 138, in load
+    code = environment.compile(source, name, filename)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "templates\dashboard.html", line 357, in template
+    <!-- 3. PAGINATION BUTTONS ({% endfor %} ke bilkul neeche) -->
+    ^^^^^^^^^^^^^^^^^^^^^
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'endfor'.
+
+2026-12-28 11:55:39,361 - ERROR - [main.py:169] - Dashboard Error:
+Traceback (most recent call last):
+  File "C:\Users\Zeeshan\Desktop\Task_manager\main.py", line 147, in home
+    return templates.TemplateResponse(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        request=request,
+        ^^^^^^^^^^^^^^^^
+    ...<16 lines>...
+        }
+        ^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\starlette\templating.py", line 148, in TemplateResponse
+    template = self.get_template(name)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\starlette\templating.py", line 115, in get_template
+    return self.env.get_template(name)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\loaders.py", line 138, in load
+    code = environment.compile(source, name, filename)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "templates\dashboard.html", line 374, in template
+    {% endif %}
+jinja2.exceptions.TemplateSyntaxError: Unexpected end of template. Jinja was looking for the following tags: 'elif' or 'else' or 'endif'. The innermost block that needs to be closed is 'if'.
+
+2026-12-28 11:57:22,798 - ERROR - [main.py:169] - Dashboard Error:
+Traceback (most recent call last):
+  File "C:\Users\Zeeshan\Desktop\Task_manager\main.py", line 147, in home
+    return templates.TemplateResponse(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        request=request,
+        ^^^^^^^^^^^^^^^^
+    ...<16 lines>...
+        }
+        ^
+    )
+    ^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\starlette\templating.py", line 148, in TemplateResponse
+    template = self.get_template(name)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\starlette\templating.py", line 115, in get_template
+    return self.env.get_template(name)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\loaders.py", line 138, in load
+    code = environment.compile(source, name, filename)
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 771, in compile
+    self.handle_exception(source=source_hint)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zeeshan\AppData\Local\Python\pythoncore-3.15-64\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "templates\dashboard.html", line 376, in template
+    {% endfor %}
+jinja2.exceptions.TemplateSyntaxError: Encountered unknown tag 'endfor'. Jinja was looking for the following tags: 'elif' or 'else' or 'endif'. The innermost block that needs to be closed is 'if'.
+
+2026-12-28 12:10:50,701 - INFO - [main.py:32] - App band ho rahi hai.
+2026-12-28 12:44:23,006 - INFO - [main.py:32] - App start ho rahi hai aur database tables check ho rahe hain...
+2026-12-28 12:45:53,643 - WARNING - [main.py:79] - Invalid ya expired JWT token mila: Signature has expired.
+2026-12-28 12:45:57,230 - INFO - [main.py:291] - User 'ali' login ho gaya.
+2026-12-28 12:46:21,812 - INFO - [main.py:297] - Ek user ne logout kiya.
+2026-12-28 12:46:28,203 - INFO - [main.py:291] - User 'ayesha' login ho gaya.
+2026-12-28 12:48:16,997 - INFO - [main.py:440] - Task ID 5 ka status 'completed' kar diya gaya.
+2026-12-28 12:58:15,945 - WARNING - [main.py:268] - Failed login attempt for username: 'ghalat_user'
+2026-12-28 12:58:17,595 - INFO - [main.py:235] - Naya user register hua: 'zeeshan' (Role: member)
+2026-12-28 12:58:18,061 - INFO - [main.py:291] - User 'zeeshan' login ho gaya.
+2026-12-28 12:58:19,429 - INFO - [main.py:235] - Naya user register hua: 'zeeshan' (Role: member)
+2026-12-28 12:58:19,477 - WARNING - [main.py:217] - Signup fail: Username 'zeeshan' ya Email 'zeeshan@example.com' pehle se mojood hai.
+2026-12-28 12:58:21,142 - INFO - [main.py:235] - Naya user register hua: 'zeeshan' (Role: member)
+2026-12-28 12:58:21,583 - WARNING - [main.py:268] - Failed login attempt for username: 'zeeshan'

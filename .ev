@@ -1,0 +1,3 @@
+DATABASE_URL=postgresql://user:ayesha.7@localhost/shop_db
+SECRET_KEY=786786
+ALGORITHM=HS256
